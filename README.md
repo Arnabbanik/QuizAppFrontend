@@ -1,0 +1,2 @@
+# QuizAppFrontend
+GenAi project
